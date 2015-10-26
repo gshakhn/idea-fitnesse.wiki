@@ -72,18 +72,11 @@ Formatter:
 
  - [x] Better formatting (wiki like) for test results
  - [x] Formatting for simple table
- - [ ] Fix formatting for format `| script: echo fixture |`
- - [ ] Fix formatting for format `!| script | echo fixture |`
- - [ ] Fix formatting for scenario table names
+ - [x] Fix formatting for format `| script: echo fixture |`
+ - [x] Fix formatting for format `!| script | echo fixture |`
+ - [x] Fix formatting for scenario table names
  - [x] Fix formatting for escaped tables
- - [ ] Fix empty cells
-
-Navigation:
-
- - [ ] resolve wiki links with parent, child and absolute paths
- - [ ] Resolve Anchor links
- - [ ] Create "page crawler" (or FileSystem implementation) that takes (test) (re)sources as a base directory or <module-root>/<any-dir>. This should allow us to use default FitNesse logic.
- - [ ] Find usages for scenario tables
+ - [x] Fix empty cells
 
 Content assist:
  - [x] create classes based on fixture class name
@@ -96,6 +89,13 @@ Content assist:
     - [ ] decision table methods
     - [ ] script/scenario table methods
 
+Navigation:
+
+ - [ ] resolve wiki links with parent, child and absolute paths
+ - [ ] Resolve Anchor links
+ - [ ] Create "page crawler" (or FileSystem implementation) that takes (test) (re)sources as a base directory or <module-root>/<any-dir>. This should allow us to use default FitNesse logic.
+ - [ ] Find usages for scenario tables
+
 Make fixture resolution more FitNesse-like:
 
  - [ ] Import table support
@@ -107,16 +107,15 @@ Make fixture resolution more FitNesse-like:
 
 Page creation:
 
- - [ ] create a single file page format (move properties in page header?)
+ - [ ] create a single file page format (move properties in page header? Markdown support?)
  - [ ] Mark FitNesseRoot directory? (see com.jetbrains.python.module.PyContentEntriesEditor (Template Folder))
 
 More:
 
  - [x] Display page name in editor tab, instead of `content.txt`
  - [ ] Add properties tab/section to editor window.
- - [ ] Code formatting (Cmd-Alt-L) (check Cucumber's GherkinFormattingModelBuilder) See https://github.com/gshakhn/idea-fitnesse/issues/12
+ - [x] Code formatting (Cmd-Alt-L) (check Cucumber's GherkinFormattingModelBuilder) See https://github.com/gshakhn/idea-fitnesse/issues/12
  - [x] Support IntelliJ 15
- - [ ] Port features from https://bitbucket.org/mmeiboom/fitnesse-plugin-for-intellij
-   - [ ] Symbol highlighting
+ - [ ] Symbol highlighting (highlight snippets starting with an exclamation mark)
  - [ ] Deal with symlinks?
  - [ ] create structure view factory for wiki pages
