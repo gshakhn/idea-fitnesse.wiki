@@ -93,7 +93,6 @@ Navigation:
 
  - [ ] resolve wiki links with parent, child and absolute paths
  - [ ] Resolve Anchor links
- - [ ] Create "page crawler" (or FileSystem implementation) that takes (test) (re)sources as a base directory or <module-root>/<any-dir>. This should allow us to use default FitNesse logic.
  - [ ] Find usages for scenario tables
 
 Make fixture resolution more FitNesse-like:
