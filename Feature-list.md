@@ -85,9 +85,13 @@ Content assist:
  - [x] Find usages from Java to wiki page (via FixtureClassIndex and FixtureMethodIndex)
  - [x] Do not display Java fixture classes as unused, when only used by FitNesse
  - [ ] rename:
-    - [ ] fixture names / classes
+    - [x] fixture names / classes
+    - [ ] fixture names with fully qualified class names defined
     - [ ] decision table methods
-    - [ ] script/scenario table methods
+    - [ ] script table methods
+    - [ ] scenario names
+       - [ ] scenario used in decision table name
+       - [ ] scenario used in script row
 
 Navigation:
 
