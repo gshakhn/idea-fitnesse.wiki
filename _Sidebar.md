@@ -1,6 +1,5 @@
-[FitNesse](http://fitnesse.org)
-***
-[plugin repo](https://plugins.jetbrains.com/plugin/7908)
-***
-[Releases](https://github.com/gshakhn/idea-fitnesse/releases)
-***
+[FitNesse home page](http://fitnesse.org)
+
+[Jetbrains plugin repository](https://plugins.jetbrains.com/plugin/7908)
+
+[Idea-fitnesse releases](https://github.com/gshakhn/idea-fitnesse/releases)
