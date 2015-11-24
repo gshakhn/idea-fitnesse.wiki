@@ -115,6 +115,7 @@ Page creation:
 
 More:
 
+ - [ ] Make Java specific part (reference resolution) optional, so plugin also works with PyCharm, PhpStorm, etc.
  - [x] Display page name in editor tab, instead of `content.txt`
  - [ ] Add properties tab/section to editor window.
  - [x] Code formatting (Cmd-Alt-L) (check Cucumber's GherkinFormattingModelBuilder) See https://github.com/gshakhn/idea-fitnesse/issues/12
