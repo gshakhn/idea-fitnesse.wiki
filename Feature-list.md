@@ -87,8 +87,8 @@ Content assist:
  - [ ] rename:
     - [x] fixture names / classes
     - [ ] fixture names with fully qualified class names defined
-    - [ ] decision table methods
-    - [ ] script table methods
+    - [x] decision table methods (by renaming Java method)
+    - [x] script table methods (by renaming Java method)
     - [ ] scenario names
        - [ ] scenario used in decision table name
        - [ ] scenario used in script row
