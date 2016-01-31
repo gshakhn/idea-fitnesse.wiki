@@ -2,7 +2,7 @@ Welcome to the IDEA-FitNesse wiki!
 
 This plugin adds FitNesse/SLiM support to IntelliJ.
 
-Here's a small "Plan de campagne".
+Here's a small "Plan de Campagne".
 
 IDE navigation/references:
 
@@ -123,3 +123,4 @@ More:
  - [ ] Symbol highlighting (highlight snippets starting with an exclamation mark)
  - [ ] Deal with symlinks?
  - [ ] create structure view factory for wiki pages
+ - [ ] Launch a wiki server
